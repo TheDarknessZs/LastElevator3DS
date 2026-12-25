@@ -1,0 +1,13 @@
+--atlas -f rgba -z auto
+ui_start.png
+ui_guide.png
+ui_ach.png
+ui_logo.png
+ui_back.png
+ui_next.png
+ui_close.png
+ui_retry.png
+ui_title.png
+ui_snd_on.png
+ui_snd_off.png
+ui_snd_na.png
