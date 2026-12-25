@@ -1,0 +1,17 @@
+build/
+*.elf
+*.3dsx
+*.smdh
+*.cia
+*.map
+build_cia/
+scripts/__pycache__/
+game_files/
+romfs/
+resources/icon.png
+resources/banner.png
+resources/banner.wav
+tools/
+gfx/*
+!gfx/ui_*.png
+!gfx/ui.t3s
